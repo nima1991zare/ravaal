@@ -1,0 +1,36 @@
+# Environment and secrets
+.env
+.env.*
+!.env.example
+**/key.properties
+**/*.jks
+**/*.keystore
+**/google-services.json
+
+# Flutter/Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+coverage/
+**/generated_plugin_registrant.dart
+
+# Node
+node_modules/
+.next/
+dist/
+*.tsbuildinfo
+
+# IDE/OS
+.idea/
+.vscode/
+*.iml
+.DS_Store
+Thumbs.db
+
+# Local data
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+storage/
