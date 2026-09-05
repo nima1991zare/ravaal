@@ -1,0 +1,54 @@
+{
+  "primitive": {
+    "color": {
+      "ink900": "#173042",
+      "teal600": "#187D73",
+      "saffron500": "#E7A928",
+      "ivory50": "#FBF8F1",
+      "white": "#FFFFFF",
+      "charcoal900": "#172126",
+      "slate600": "#5B6870",
+      "success600": "#287A4B",
+      "warning700": "#9A6400",
+      "error600": "#B3261E",
+      "darkSurface": "#1F2B31",
+      "darkSubtle": "#26343A",
+      "darkText": "#F5F7F4",
+      "darkMuted": "#C2CCD0",
+      "darkTeal": "#4DB8AA",
+      "darkOutline": "#68777D",
+      "lightSubtle": "#F1F5F3",
+      "lightOutline": "#C5CECA",
+      "darkSaffron": "#F2BE55"
+    },
+    "space": {"1": 4, "2": 8, "3": 12, "4": 16, "6": 24, "8": 32, "10": 40, "12": 48},
+    "radius": {"none": 0, "sm": 8, "md": 12, "lg": 16, "full": 999},
+    "durationMs": {"press": 100, "fast": 150, "standard": 220, "complex": 300}
+  },
+  "semantic": {
+    "light": {
+      "canvas": "{primitive.color.ivory50}",
+      "surface": "{primitive.color.white}",
+      "subtle": "{primitive.color.lightSubtle}",
+      "textPrimary": "{primitive.color.ink900}",
+      "textSecondary": "{primitive.color.slate600}",
+      "primary": "{primitive.color.teal600}",
+      "onPrimary": "{primitive.color.white}",
+      "accent": "{primitive.color.saffron500}",
+      "outline": "{primitive.color.lightOutline}",
+      "focus": "{primitive.color.ink900}"
+    },
+    "dark": {
+      "canvas": "{primitive.color.charcoal900}",
+      "surface": "{primitive.color.darkSurface}",
+      "subtle": "{primitive.color.darkSubtle}",
+      "textPrimary": "{primitive.color.darkText}",
+      "textSecondary": "{primitive.color.darkMuted}",
+      "primary": "{primitive.color.darkTeal}",
+      "onPrimary": "{primitive.color.charcoal900}",
+      "accent": "{primitive.color.darkSaffron}",
+      "outline": "{primitive.color.darkOutline}",
+      "focus": "{primitive.color.darkSaffron}"
+    }
+  }
+}
