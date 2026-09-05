@@ -24,13 +24,6 @@ class MeetingsScreen extends ConsumerWidget {
     return Scaffold(
       appBar: AppBar(
         title: const Text('جلسه‌ها'),
-        actions: [
-          IconButton(
-            tooltip: 'جلسه جدید',
-            onPressed: () => showMeetingEditor(context),
-            icon: const Icon(Icons.add_rounded),
-          ),
-        ],
       ),
       floatingActionButton: FloatingActionButton.extended(
         onPressed: () => showMeetingEditor(context),
