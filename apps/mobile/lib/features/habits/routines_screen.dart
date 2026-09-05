@@ -64,11 +64,6 @@ class RoutinesScreen extends ConsumerWidget {
             onPressed: () => context.push('/review'),
             icon: const Icon(Icons.insights_outlined),
           ),
-          IconButton(
-            tooltip: 'افزودن عادت',
-            onPressed: () => _create(context, ref),
-            icon: const Icon(Icons.add_rounded),
-          ),
         ],
       ),
       floatingActionButton: FloatingActionButton.extended(

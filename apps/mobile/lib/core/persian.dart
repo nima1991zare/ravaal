@@ -1,3 +1,4 @@
+import 'package:ravaal/core/repeat.dart';
 import 'package:shamsi_date/shamsi_date.dart';
 
 const _persianDigits = '۰۱۲۳۴۵۶۷۸۹';
@@ -49,8 +50,12 @@ String formatJalaliFull(
   DateTime date, {
   DigitStyle digitStyle = DigitStyle.persian,
 }) {
-  final jalali = Jalali.fromDateTime(date.toLocal());
-  return '${jalali.formatter.wN}، ${formatDigits(jalali.day, digitStyle)} '
+  final local = date.toLocal();
+  final jalali = Jalali.fromDateTime(local);
+  // shamsi_date spells weekdays with a space («یک شنبه»); Persian orthography
+  // wants a zero-width non-joiner, which persianWeekdayNames already carries.
+  final weekday = persianWeekdayNames[persianWeekday(local)];
+  return '$weekday، ${formatDigits(jalali.day, digitStyle)} '
       '${jalali.formatter.mN} ${formatDigits(jalali.year, digitStyle)}';
 }
 
