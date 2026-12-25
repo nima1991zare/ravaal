@@ -14,3 +14,14 @@ Per app: Flutter (`cd apps/mobile && flutter pub get && flutter run`), API (`cd 
 - Logic lives per `apps/*` and in `packages/`. `RAVAAL_MASTER_PROMPT.md` is the product spec.
 - **Do NOT** commit signing keys / OTP creds; ignore `node_modules/`, `.next/`, `.dart_tool/`, `dist/`.
 - ⚠️ This overlaps with `Projects/Myket/cal` (also Ravaal) — decide which is the source of truth before building further; `cal` looks the newer one.
+
+---
+
+### Built by Nima Zare
+
+**Nima Zare** — Full-Stack Developer & Product Builder · Shiraz, Iran · remote worldwide
+
+- Portfolio: [nimabuild.podu.dev](https://nimabuild.podu.dev/)
+- GitHub: [@nimabuild](https://github.com/nimabuild)
+- LinkedIn: [nima-zare-dev](https://www.linkedin.com/in/nima-zare-dev/)
+- Email: nima1991zare@gmail.com
